@@ -7,4 +7,4 @@ My finance background and hands-on sales experience give me a natural edge in un
 
 🔧 **Tools:** SQL (BigQuery, advanced queries) · Power BI · DAX · Excel (Power Query, Power Pivot, data modeling, VBA, dashboards)
 
-📊 Currently building: credit risk and loan portfolio performance analysis  end to end project
+📊 Currently building: credit risk and loan portfolio performance analysis  end to end project.
